@@ -10,10 +10,10 @@
   "homepage": "https://wapliss.com/integrations#deepseek",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/proteuscrypto/wapliss-for-deepseek.git"
+    "url": "git+https://github.com/wapliss/wapliss-for-deepseek.git"
   },
   "bugs": {
-    "url": "https://github.com/proteuscrypto/wapliss-for-deepseek/issues"
+    "url": "https://github.com/wapliss/wapliss-for-deepseek/issues"
   },
   "keywords": [
     "dsh-plugin",
