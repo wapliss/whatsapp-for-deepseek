@@ -50,7 +50,7 @@ server; it stores no account data, messages or credentials.
 
 | Surface | How | Status |
 | --- | --- | --- |
-| DeepSeek Harness (`dsh web`, TUI, headless) with DeepSeek V4 | `dsh plugin --profile web add "github:wapliss/wapliss-for-deepseek#main"` | Works (tested with `dsh` 0.2.2-rc.1) |
+| DeepSeek Harness (`dsh web`, TUI, headless) with DeepSeek V4 | `dsh plugin --profile web add "github:wapliss/whatsapp-for-deepseek#main"` | Works (tested with `dsh` 0.2.2-rc.1) |
 | DeepSeek chat (chat.deepseek.com, mobile apps) | Not possible: no MCP connectors | — |
 | Your own agent on the DeepSeek API | Any MCP client: see [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | Works |
 
@@ -65,12 +65,12 @@ server; it stores no account data, messages or credentials.
 
    ```sh
    echo 'WAPLISS_API_KEY=wp_live_your_key' >> ~/.dsh/.env && chmod 600 ~/.dsh/.env
-   npx -y @deepseek-ai/dsh plugin --profile web add "github:wapliss/wapliss-for-deepseek#main"
+   npx -y @deepseek-ai/dsh plugin --profile web add "github:wapliss/whatsapp-for-deepseek#main"
    npx -y @deepseek-ai/dsh web
    ```
 
    Web UI alternative: **Settings → Plugins → Add** with
-   `github:wapliss/wapliss-for-deepseek#main`.
+   `github:wapliss/whatsapp-for-deepseek#main`.
 4. Ask: *"Check my Wapliss account"*. Tools appear as `mcp__wapliss__*`.
 
 Without `WAPLISS_API_KEY` the Wapliss row stays disabled: the harness starts
@@ -267,14 +267,14 @@ the same 16 tools, voice-note transcripts and photo descriptions.
 
 | Assistant | Where it works | Format | Get it | Guide |
 | --- | --- | --- | --- | --- |
-| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/wapliss/wapliss-whatsapp-for-claude](https://github.com/wapliss/wapliss-whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
-| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/wapliss/wapliss-for-chatgpt](https://github.com/wapliss/wapliss-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
-| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/wapliss/wapliss-for-gemini](https://github.com/wapliss/wapliss-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
+| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/wapliss/whatsapp-for-claude](https://github.com/wapliss/whatsapp-for-claude) | [Guide](https://wapliss.com/en/claude) |
+| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/wapliss/whatsapp-for-chatgpt](https://github.com/wapliss/whatsapp-for-chatgpt) | [Guide](https://wapliss.com/en/chatgpt) |
+| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/wapliss/whatsapp-for-gemini](https://github.com/wapliss/whatsapp-for-gemini) | [Guide](https://wapliss.com/en/gemini) |
 | **DeepSeek** | DeepSeek Harness (dsh) | dsh bundle | this repository | [Guide](https://wapliss.com/en/deepseek) |
-| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/wapliss/wapliss-for-copilot](https://github.com/wapliss/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
-| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/wapliss/wapliss-for-grok](https://github.com/wapliss/wapliss-for-grok) | [Guide](https://wapliss.com/en/grok) |
-| Perplexity | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | [github.com/wapliss/wapliss-for-perplexity](https://github.com/wapliss/wapliss-for-perplexity) | [Guide](https://wapliss.com/en/perplexity) |
-| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/wapliss/wapliss-for-m365-copilot](https://github.com/wapliss/wapliss-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
+| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/wapliss/whatsapp-for-copilot](https://github.com/wapliss/whatsapp-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
+| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/wapliss/whatsapp-for-grok](https://github.com/wapliss/whatsapp-for-grok) | [Guide](https://wapliss.com/en/grok) |
+| Perplexity | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | [github.com/wapliss/whatsapp-for-perplexity](https://github.com/wapliss/whatsapp-for-perplexity) | [Guide](https://wapliss.com/en/perplexity) |
+| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/wapliss/whatsapp-for-m365-copilot](https://github.com/wapliss/whatsapp-for-m365-copilot) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 
 ## Credits and support
@@ -283,7 +283,7 @@ the same 16 tools, voice-note transcripts and photo descriptions.
   ([GitHub](https://github.com/netdigitaltech)), the company that created and owns
   [Wapliss](https://wapliss.com/). NetDigitalTech builds web, mobile and AI
   applications. Albuquerque, New Mexico, USA · commerce@netdigitaltech.com
-- Support: [open an issue](https://github.com/wapliss/wapliss-for-deepseek/issues) in this repository.
+- Support: [open an issue](https://github.com/wapliss/whatsapp-for-deepseek/issues) in this repository.
 - Integration guide: [wapliss.com/en/deepseek](https://wapliss.com/en/deepseek)
 
 
