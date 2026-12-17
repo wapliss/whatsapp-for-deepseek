@@ -17,11 +17,11 @@
         "es": "Lee tus chats y grupos de WhatsApp y envía mensajes, archivos, ubicaciones, contactos y encuestas con Wapliss.",
         "zh": "通过 Wapliss 读取 WhatsApp 聊天和群组，并发送消息、媒体、位置、联系人和投票。"
       },
-      "icon": "https://raw.githubusercontent.com/wapliss/wapliss-for-deepseek/main/icon.png",
+      "icon": "https://raw.githubusercontent.com/wapliss/whatsapp-for-deepseek/main/icon.png",
       "author": "netdigitaltech",
       "homepage": "https://wapliss.com/integrations#deepseek",
       "repository": {
-        "url": "https://github.com/wapliss/wapliss-for-deepseek"
+        "url": "https://github.com/wapliss/whatsapp-for-deepseek"
       },
       "versions": [
         {
@@ -32,7 +32,7 @@
           },
           "source": {
             "type": "git",
-            "url": "https://github.com/wapliss/wapliss-for-deepseek",
+            "url": "https://github.com/wapliss/whatsapp-for-deepseek",
             "commit": "a939f24ec4f34c6fe591b5b249b38e7f0b2fb0b0"
           }
         }
