@@ -128,7 +128,7 @@ def static():
         check("skill never asks for the key in chat", "Never ask the user to paste the key" in text)
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md").is_file() else ""
-    check("README has install command", "dsh plugin --profile" in readme and "github:wapliss/wapliss-for-deepseek" in readme)
+    check("README has install command", "dsh plugin --profile" in readme and "github:wapliss/whatsapp-for-deepseek" in readme)
     check("README mentions WAPLISS_API_KEY", "WAPLISS_API_KEY" in readme)
 
 
