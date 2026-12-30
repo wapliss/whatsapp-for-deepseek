@@ -18,6 +18,7 @@ EXPECTED_TOOLS = {
     "send_text_message", "send_image", "send_document", "send_audio", "send_video", "send_location",
     "send_contact", "send_poll", "forward_messages", "get_chats", "get_chat_history", "get_message",
     "get_last_incoming_messages", "get_last_outgoing_messages", "get_group", "get_account_status",
+    "reply_message", "send_reaction", "edit_message", "delete_message", "mark_read", "set_typing",
 }
 
 
@@ -124,7 +125,7 @@ def static():
                 check(f"skill {flag} is boolean", isinstance(fm[flag], bool))
         check("skill uses dsh tool names mcp__wapliss__*", "mcp__wapliss__" in text)
         missing = [t for t in EXPECTED_TOOLS if f"`{t}`" not in text]
-        check("skill documents all 16 tools", not missing, missing)
+        check("skill documents all 22 tools", not missing, missing)
         check("skill never asks for the key in chat", "Never ask the user to paste the key" in text)
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md").is_file() else ""
@@ -168,7 +169,7 @@ def live():
     s, r, _ = rpc(url, "tools/list", auth, 2)
     res = r.get("result", {}) if isinstance(r, dict) else {}
     names = {t.get("name") for t in res.get("tools", [])}
-    check("live: tools/list returns the 16 tools", names == EXPECTED_TOOLS, names ^ EXPECTED_TOOLS)
+    check("live: tools/list returns the 22 tools", names == EXPECTED_TOOLS, names ^ EXPECTED_TOOLS)
     check("live: 2026-07-28 cacheable fields (ttlMs, cacheScope)", isinstance(res.get("ttlMs"), int) and res.get("cacheScope") in ("public", "private"), res.keys())
 
 
